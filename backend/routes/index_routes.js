@@ -1,11 +1,11 @@
 const express = require("express");
+
 const router = express.Router();
 
-const testRoutes = require("./test_routes");
 
-router.use("/test", testRoutes);
+const authRoutes = require("./auth_routes")
+
+
+router.use("/auth", authRoutes);
 
 module.exports = router;
-
-
-// Centernal place to register api 

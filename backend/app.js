@@ -41,6 +41,7 @@ app.get("/api/v1/health", (req, res) => {
 // API routes
 app.use("/api/v1", apiRoutes);
 
+
 // Centralized error handler (must be last)
 app.use(errorHandler);
 
